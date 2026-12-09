@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use H5Z-ZFP, please cite it using the metadata below."
+title: "H5Z-ZFP: HDF5 filter plugin for zfp"
+type: software
+authors:
+  - family-names: Miller
+    given-names: Mark C.
+    affiliation: Lawrence Livermore National Laboratory
+    orcid: "https://orcid.org/0000-0003-2422-2866"
+  - family-names: Breitenfeld
+    given-names: Michael Scot
+    affiliation: The HDF Group
+    orcid: "https://orcid.org/0000-0001-9858-681X"
+version: 1.1.1
+date-released: 2023-08-31
+doi: 10.5281/zenodo.25018638
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25018638
+    description: "All versions (concept DOI); resolves to the latest release"
+  - type: doi
+    value: 10.5281/zenodo.25018639
+    description: "Version 1.1.1"
+repository-code: "https://github.com/LLNL/H5Z-ZFP"
+license: BSD-3-Clause
+abstract: >-
+  A highly flexible floating point and integer compression plugin
+  for the HDF5 library using ZFP compression.
+keywords:
+  - HDF5
+  - zfp
+  - compression
+  - filter plugin
